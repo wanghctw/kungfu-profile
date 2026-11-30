@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王皓正 教練｜新北永和地區一對一專屬指導・身心修養與科學強身</title>
+    <meta name="description" content="新北永和地區一對一專屬指導。中華民國體育運動總會甲級國術教練王皓正親自指導，結合武壇八極拳、八卦掌、劈掛掌精髓與現代人體力學，專為想強身健體、舒緩高壓、零基礎入門的現代人設計。">
+    
+    <!-- Google Fonts: 思源宋體 (標題韻味) & 思源黑體 (內文易讀性) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: '#F9F7F2',      /* 宣紙米白背景 */
+                        paperDark: '#EFECE4',  /* 淺砂石區塊背景 */
+                        ink: '#232726',        /* 沉穩墨黑文字 */
+                        inkLight: '#525956',   /* 次要灰墨文字 */
+                        bamboo: '#2C4C3B',     /* 主色：沉穩竹青綠 */
+                        bambooHover: '#1E3629',
+                        gold: '#9E7B42',       /* 點綴：溫潤古銅金 */
+                        goldLight: '#F3ECE0',
+                    },
+                    fontFamily: {
+                        serif: ['"Noto Serif TC"', 'serif'],
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F9F7F2;
+            color: #232726;
+            font-family: 'Noto Sans TC', sans-serif;
+            letter-spacing: 0.02em;
+        }
+        h1, h2, h3, .font-serif-title {
+            font-family: 'Noto Serif TC', serif;
+        }
+        /* 細微宣紙紋理感 */
+        .bg-texture {
+            background-image: radial-gradient(#2C4C3B 0.4px, transparent 0.4px);
+            background-size: 24px 24px;
+            background-color: #F9F7F2;
+        }
+    </style>
+</head>
+<body class="antialiased pb-16 md:pb-0">
+
+    <!-- 頂部導覽列 -->
+    <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-stone-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2.5">
+                <span class="w-8 h-8 rounded bg-bamboo text-paper flex items-center justify-center font-serif font-bold text-lg">武</span>
+                <div>
+                    <span class="font-serif font-bold text-lg text-ink tracking-wider">王皓正 教練</span>
+                    <span class="hidden sm:inline-block text-xs text-inkLight ml-2 border-l border-stone-300 pl-2">新北永和地區一對一專屬指導</span>
+                </div>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-inkLight">
+                <a href="#philosophy" class="hover:text-bamboo transition">修身理念</a>
+                <a href="#curriculum" class="hover:text-bamboo transition">課程主軸</a>
+                <a href="#trial" class="hover:text-bamboo transition">體驗課流程</a>
+                <a href="#pricing" class="hover:text-bamboo transition">收費與地點</a>
+                <a href="#coach" class="hover:text-bamboo transition">教練資歷</a>
+                <a href="#faq" class="hover:text-bamboo transition">常見問題</a>
+            </nav>
+
+            <a href="#contact" class="hidden md:inline-flex items-center px-4 py-2 rounded-md bg-bamboo text-white text-sm font-medium hover:bg-bambooHover transition shadow-sm">
+                預約體驗課
+            </a>
+
+            <!-- 手機版選單按鈕 -->
+            <button id="mobile-menu-btn" class="md:hidden p-2 rounded-md text-ink hover:bg-stone-200/60 focus:outline-none" aria-label="開啟選單">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- 手機版下拉選單 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-paper border-b border-stone-200 px-4 pt-2 pb-4 space-y-2 text-sm">
+            <a href="#philosophy" class="block py-2 text-inkLight hover:text-bamboo">修身理念</a>
+            <a href="#curriculum" class="block py-2 text-inkLight hover:text-bamboo">課程主軸</a>
+            <a href="#trial" class="block py-2 text-inkLight hover:text-bamboo">體驗課流程</a>
+            <a href="#pricing" class="block py-2 text-inkLight hover:text-bamboo">收費方案與地點</a>
+            <a href="#coach" class="block py-2 text-inkLight hover:text-bamboo">教練資歷</a>
+            <a href="#faq" class="block py-2 text-inkLight hover:text-bamboo">常見問題</a>
+        </div>
+    </header>
+
+    <!-- 1. 首屏 Hero Section -->
+    <section class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28 border-b border-stone-200/70">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- 左側主文案 -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-goldLight border border-gold/30 text-gold text-xs sm:text-sm font-medium">
+                        <span>新北永和地區周邊一對一專屬指導</span>
+                        <span>•</span>
+                        <span>零基礎成人友善</span>
+                    </div>
+                    
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-ink leading-tight tracking-tight">
+                        以傳統武學根基，<br class="hidden sm:inline">
+                        打造現代人的<span class="text-bamboo">強健體魄</span>與<span class="text-bamboo">靜心之道</span>
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-inkLight leading-relaxed max-w-2xl">
+                        不需要硬橋硬馬的體能煎熬，也不必擔心團體班跟不上進度。傳承自<strong class="text-ink font-medium">武壇系統</strong>的嚴謹功法，與<strong class="text-ink font-medium">體育運動總會甲級國術教練</strong>的資歷，陪您在每次吐納與舉手投足間，找回身體的穩定、柔韌與專注。
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#contact" class="inline-flex justify-center items-center px-6 py-3.5 rounded-lg bg-bamboo text-white font-medium hover:bg-bambooHover transition shadow-md text-base">
+                            預約初次體驗課
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                        </a>
+                    </div>
+
+                    <!-- 三大核心信任指標 -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-stone-200/80 text-sm">
+                        <div>
+                            <p class="font-serif font-bold text-bamboo text-lg sm:text-xl">武術傳承</p>
+                            <p class="text-inkLight text-xs sm:text-sm mt-0.5">傳承自武壇林仲曦 老師門下</p>
+                        </div>
+                        <div>
+                            <p class="font-serif font-bold text-bamboo text-lg sm:text-xl">武壇系統</p>
+                            <p class="text-inkLight text-xs sm:text-sm mt-0.5">八極・劈掛・八卦・螳螂・兵器</p>
+                        </div>
+                        <div>
+                            <p class="font-serif font-bold text-bamboo text-lg sm:text-xl">甲級教練</p>
+                            <p class="text-inkLight text-xs sm:text-sm mt-0.5">體育運動總會最高級別認證</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右側視覺卡片（可替換為教練實際照片） -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-2xl overflow-hidden shadow-xl bg-stone-200 aspect-[4/5] border border-stone-300/60">
+                        <!-- 建議將此 img src 替換為王教練於戶外公園或道館的清晰形象照 -->
+                        <img src="https://wutang.tw/images/kungfu-class-cover-1.jpg" 
+                             onerror="this.src='https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80'"
+                             alt="王皓正 教練 武術教學形象照" 
+                             class="w-full h-full object-cover object-top">
+                        <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+                            <p class="text-xs tracking-widest uppercase text-amber-200/90 mb-1">WUTAN MARTIAL ARTS</p>
+                            <p class="font-serif text-xl font-bold">「練拳先正身，正身先靜心。」</p>
+                            <p class="text-sm text-stone-200 mt-1">適合想遠離慢性疲勞、建立終身運動習慣的您</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. 痛點共鳴：為什麼選擇傳統武術強身？ -->
+    <section id="philosophy" class="py-16 lg:py-24 bg-paperDark/60">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-gold text-sm font-medium tracking-widest">PHILOSOPHY</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-ink mt-2">不同於健身房的力竭重訓，武術帶給您「內外兼修」的改變</h2>
+                <p class="text-inkLight mt-4 leading-relaxed">
+                    許多長期久坐辦公室、肩頸僵硬或步入中壯年的朋友，想運動卻怕盲目練傷膝蓋與腰椎。一對一專屬指導將動作回歸「人體自然結構」，讓每一次練習都成為身體的深度修復。
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-paper p-8 rounded-xl border border-stone-200/80 shadow-sm">
+                    <div class="w-12 h-12 rounded-lg bg-bamboo/10 text-bamboo flex items-center justify-center mb-5 font-serif font-bold text-xl">
+                        筋
+                    </div>
+                    <h3 class="text-xl font-bold text-ink mb-3">矯正體態與關節鬆活</h3>
+                    <p class="text-inkLight text-sm leading-relaxed">
+                        透過傳統武術特有的「開肩、活胯、拔背」基礎功，逐步打開因長期用電腦、滑手機而緊繃的胸廓與肩頸，找回脊椎應有的彈性與活動度。
+                    </p>
+                </div>
+
+                <div class="bg-paper p-8 rounded-xl border border-stone-200/80 shadow-sm">
+                    <div class="w-12 h-12 rounded-lg bg-bamboo/10 text-bamboo flex items-center justify-center mb-5 font-serif font-bold text-xl">
+                        氣
+                    </div>
+                    <h3 class="text-xl font-bold text-ink mb-3">動中求靜的深度減壓</h3>
+                    <p class="text-inkLight text-sm leading-relaxed">
+                        練拳要求「意到、氣到、力到」，在配合腹式呼吸與一招一式的專注中，大腦自然從繁雜的工作思緒抽離，課後精神飽滿而不感到過度透支。
+                    </p>
+                </div>
+
+                <div class="bg-paper p-8 rounded-xl border border-stone-200/80 shadow-sm">
+                    <div class="w-12 h-12 rounded-lg bg-bamboo/10 text-bamboo flex items-center justify-center mb-5 font-serif font-bold text-xl">
+                        穩
+                    </div>
+                    <h3 class="text-xl font-bold text-ink mb-3">一對一客製安全把關</h3>
+                    <p class="text-inkLight text-sm leading-relaxed">
+                        結合甲級教練的運動防護觀念與現代人體力學分析，精準微調您的膝蓋與重心對位，依據個人體能與舊傷史量身調整強度，零基礎也能安心進階。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. 課程主軸：三階段系統化教學 -->
+    <section id="curriculum" class="py-16 lg:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-gold text-sm font-medium tracking-widest">CURRICULUM</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-ink mt-2">三階段循序漸進課程模組</h2>
+                <p class="text-inkLight mt-4">
+                    融合武壇傳承之八極拳、八卦掌與劈掛掌精華，依您的身體狀態與學習目標客製化編排。
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 階段一 -->
+                <div class="border border-stone-200 rounded-xl p-7 bg-white/70 hover:border-bamboo/50 transition">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded bg-bamboo text-white text-xs font-medium">階段一｜打好底子</span>
+                        <span class="text-xs text-inkLight">適合所有零基礎初學者</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-ink mb-2">基礎築基：站樁與身形校正</h3>
+                    <p class="text-sm text-inkLight mb-5">建立正確的身體架構，強化下盤與深層核心穩定度。</p>
+                    <ul class="space-y-2.5 text-sm text-ink">
+                        <li class="flex items-start"><span class="text-bamboo mr-2">▪</span>基礎樁步與結構調整</li>
+                        <li class="flex items-start"><span class="text-bamboo mr-2">▪</span>腹式逆呼吸法與氣息沉降練習</li>
+                        <li class="flex items-start"><span class="text-bamboo mr-2">▪</span>全身關節活絡與筋膜伸展基本功</li>
+                        <li class="flex items-start"><span class="text-bamboo mr-2">▪</span>保護膝蓋與腰椎的正確重心轉移</li>
+                    </ul>
+                </div>
+
+                <!-- 階段二 -->
+                <div class="border border-stone-200 rounded-xl p-7 bg-white/70 hover:border-bamboo/50 transition">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded bg-bamboo text-white text-xs font-medium">階段二｜舒展協調</span>
+                        <span class="text-xs text-inkLight">提升心肺與脊椎靈活</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-ink mb-2">身法流動：八卦掌與劈掛精華</h3>
+                    <p class="text-sm text-inkLight mb-5">透過圓轉走圈與大開大合的伸展，疏通全身氣血並增強協調性。</p>
+                    <ul class="space-y-2.5 text-sm text-ink">
+                        <li class="flex items-start"><span class="text-bamboo mr-2">▪</span>八卦掌基礎趟泥步與走圈平衡訓練</li>
+                        <li class="flex items-start"><span class="text-bamboo mr-2">▪</span>劈掛掌放長擊遠：改善肩胛與胸椎僵硬</li>
+                        <li class="flex items-start"><span class="text-bamboo mr-2">▪</span>腰胯螺旋扭轉與左右腦肢體協調</li>
+                        <li class="flex items-start"><span class="text-bamboo mr-2">▪</span>有氧耐力與動態平衡能力養成</li>
+                    </ul>
+                </div>
+
+                <!-- 階段三 -->
+                <div class="border border-stone-200 rounded-xl p-7 bg-white/70 hover:border-bamboo/50 transition">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded bg-gold text-white text-xs font-medium">階段三｜勁力護身</span>
+                        <span class="text-xs text-inkLight">進階強身與自我防衛</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-ink mb-2">整勁修煉：八極拳與實用護身</h3>
+                    <p class="text-sm text-inkLight mb-5">學習「力從地起、節節貫穿」的全身整合發力，兼具強身與安全防護。</p>
+                    <ul class="space-y-2.5 text-sm text-ink">
+                        <li class="flex items-start"><span class="text-bamboo mr-2">▪</span>小八極、八極八大勢基礎單式修煉</li>
+                        <li class="flex items-start"><span class="text-bamboo mr-2">▪</span>身體整體結構支撐與爆發力整合</li>
+                        <li class="flex items-start"><span class="text-bamboo mr-2">▪</span>日常遇襲掙脫與簡易防身應用原則</li>
+                        <li class="flex items-start"><span class="text-bamboo mr-2">▪</span>個人專屬每日 15 分鐘居家養生套路</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 第一堂 60 分鐘體驗課流程大綱 -->
+    <section id="trial" class="py-16 lg:py-24 bg-bamboo text-paper">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-amber-300 text-sm font-medium tracking-widest">FIRST SESSION ROADMAP</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-white mt-2">第一堂 60 分鐘體驗課｜您將會經歷什麼？</h2>
+                <p class="text-stone-200 mt-4 leading-relaxed">
+                    體驗課不是體能測驗，而是一場「認識自己身體結構」的深度引導。課後您會感受到全身微微發熱、肩背鬆開，精神清爽而不過度疲勞。
+                </p>
+                <div class="mt-6 bg-white/10 border border-amber-300/30 rounded-xl px-5 py-4 text-left sm:text-center text-sm text-stone-100 leading-relaxed">
+                    <span class="inline-block px-2 py-0.5 rounded bg-amber-300/20 text-amber-200 text-xs font-medium mr-2 mb-1 sm:mb-0">正式課程 90 分鐘深度節奏</span>
+                    正式課程全面採用「<strong class="text-white font-medium">每堂 90 分鐘</strong>」深度教學節奏（<span class="text-amber-200">20 分鐘關節鬆筋 → 25 分鐘站樁調息 → 35 分鐘身法招式拆解 → 10 分鐘收功放鬆</span>），讓學員從容完成身心鍛鍊，無趕進度壓力。
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <!-- 步驟 1 -->
+                <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-6 flex flex-col sm:flex-row sm:items-center gap-4">
+                    <div class="sm:w-36 shrink-0">
+                        <span class="inline-block px-3 py-1 rounded bg-amber-300/20 text-amber-200 font-mono text-sm font-bold">00 – 10 分鐘</span>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-white">身心評估與強身目標對談</h3>
+                        <p class="text-stone-200 text-sm mt-1">觀察日常站姿與體態對稱性，確認膝蓋、腰椎或肩頸舊傷史，並用科學力學角度說明練習原則，消除對武術的陌生與擔憂。</p>
+                    </div>
+                </div>
+
+                <!-- 步驟 2 -->
+                <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-6 flex flex-col sm:flex-row sm:items-center gap-4">
+                    <div class="sm:w-36 shrink-0">
+                        <span class="inline-block px-3 py-1 rounded bg-amber-300/20 text-amber-200 font-mono text-sm font-bold">10 – 22 分鐘</span>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-white">關節喚醒與武術鬆筋熱身</h3>
+                        <p class="text-stone-200 text-sm mt-1">由頸部、肩胛繞環（劈掛開肩基礎）、胸椎旋轉到髖膝踝關節逐一鬆活，讓久坐緊繃的上半身立刻感受到舒展。</p>
+                    </div>
+                </div>
+
+                <!-- 步驟 3 -->
+                <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-6 flex flex-col sm:flex-row sm:items-center gap-4">
+                    <div class="sm:w-36 shrink-0">
+                        <span class="inline-block px-3 py-1 rounded bg-amber-300/20 text-amber-200 font-mono text-sm font-bold">22 – 37 分鐘</span>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-white">核心築基：武壇站樁與呼吸調節</h3>
+                        <p class="text-stone-200 text-sm mt-1">指導「含胸拔背、沉肩墜肘」的正確對位，學習如何讓下盤力量落在腿部肌群而非膝蓋，配合腹式深呼吸體驗「外靜內動」的微汗感。</p>
+                    </div>
+                </div>
+
+                <!-- 步驟 4 -->
+                <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-6 flex flex-col sm:flex-row sm:items-center gap-4">
+                    <div class="sm:w-36 shrink-0">
+                        <span class="inline-block px-3 py-1 rounded bg-amber-300/20 text-amber-200 font-mono text-sm font-bold">37 – 52 分鐘</span>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-white">武學特色體驗：身法協調或基礎發力</h3>
+                        <p class="text-stone-200 text-sm mt-1">依您的體能與興趣二選一：體驗<strong class="text-amber-200 font-medium">劈掛掄臂與八卦走圈</strong>（偏重脊椎伸展協調），或體驗<strong class="text-amber-200 font-medium">八極拳撐掌與基礎護身</strong>（感受全身整合發力）。</p>
+                    </div>
+                </div>
+
+                <!-- 步驟 5 -->
+                <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl p-6 flex flex-col sm:flex-row sm:items-center gap-4">
+                    <div class="sm:w-36 shrink-0">
+                        <span class="inline-block px-3 py-1 rounded bg-amber-300/20 text-amber-200 font-mono text-sm font-bold">52 – 60 分鐘</span>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-white">靜態收功調息與專屬學習藍圖</h3>
+                        <p class="text-stone-200 text-sm mt-1">引導氣息平復與肌群拍打放鬆，總結今日體態觀察結果，為您規劃後續階段性的個人強身建議。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. 收費方案與永和周邊上課地點 -->
+    <section id="pricing" class="py-16 lg:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-gold text-sm font-medium tracking-widest">PRICING & LOCATION</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-ink mt-2">透明公開的課程收費方案（正式課程每堂 90 分鐘）</h2>
+                <p class="text-inkLight mt-4">
+                    提供「一對一專屬指導」與「一對二親友／夫妻共學」，無任何推銷壓力，可先從單堂體驗開始感受。
+                </p>
+            </div>
+
+            <!-- 90 分鐘教學價值說明卡片 -->
+            <div class="max-w-4xl mx-auto mb-12 bg-paperDark/70 rounded-2xl p-6 sm:p-7 border border-gold/30 shadow-sm">
+                <div class="flex flex-col sm:flex-row sm:items-start gap-4">
+                    <div class="w-11 h-11 rounded-lg bg-goldLight text-gold border border-gold/30 flex items-center justify-center font-serif font-bold text-lg shrink-0">
+                        功
+                    </div>
+                    <div>
+                        <h3 class="text-base sm:text-lg font-bold text-ink">為何正式課程全面採用「90 分鐘」架構？</h3>
+                        <p class="text-sm text-inkLight mt-2 leading-relaxed">
+                            傳統武術講究「<strong class="text-ink font-medium">鬆、靜、自然</strong>」，現代人從繁忙工作進入練功狀態，身體需要時間從緊繃中逐步沉澱。90 分鐘的從容架構，能讓學員完整經歷<strong class="text-bamboo font-medium">熱身鬆筋、站樁調息、身法拆解與收功放鬆</strong>四個階段，不急不躁，每一次上課都能讓氣血真正走通。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 收費卡片網格 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- 方案 1：體驗課 -->
+                <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block px-2.5 py-1 rounded bg-stone-100 text-inkLight text-xs font-medium mb-3">限首次預約</span>
+                        <h3 class="text-lg font-bold text-ink">初次身心體驗課</h3>
+                        <div class="mt-4 pb-4 border-b border-stone-100">
+                            <p class="text-3xl font-serif font-bold text-bamboo whitespace-nowrap">NT$ 800</p>
+                            <p class="text-xs text-bamboo font-medium mt-1 whitespace-nowrap">/ 60分鐘（一對一）</p>
+                            <p class="text-xs text-inkLight mt-0.5">一對二共學：每人 NT$ 600</p>
+                        </div>
+                        <ul class="mt-4 space-y-2.5 text-sm text-inkLight">
+                            <li>✓ 完整 60 分鐘體態評估與功法體驗</li>
+                            <li>✓ 當日報名期課，<strong class="text-bamboo">全額折抵 NT$ 800</strong></li>
+                            <li>✓ 零壓力了解教練教學風格</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="mt-6 block w-full py-2.5 text-center rounded-lg border border-bamboo text-bamboo text-sm font-medium hover:bg-bamboo hover:text-white transition">
+                        預約體驗
+                    </a>
+                </div>
+
+                <!-- 方案 2：單堂計費 -->
+                <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block px-2.5 py-1 rounded bg-stone-100 text-inkLight text-xs font-medium mb-3">隨約隨上</span>
+                        <h3 class="text-lg font-bold text-ink">單堂彈性計費</h3>
+                        <div class="mt-4 pb-4 border-b border-stone-100">
+                            <p class="text-3xl font-serif font-bold text-ink whitespace-nowrap">NT$ 2,200</p>
+                            <p class="text-xs text-ink font-medium mt-1 whitespace-nowrap">/ 90分鐘（一對一）</p>
+                            <p class="text-xs text-inkLight mt-0.5">一對二共學：每人 NT$ 1,500</p>
+                        </div>
+                        <ul class="mt-4 space-y-2.5 text-sm text-inkLight">
+                            <li>✓ 適合排班不固定之商務人士</li>
+                            <li>✓ 單次結算，時間彈性協調</li>
+                            <li>✓ 完整 90 分鐘客製化動作與功法調整</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="mt-6 block w-full py-2.5 text-center rounded-lg border border-stone-300 text-ink text-sm font-medium hover:bg-stone-100 transition">
+                        諮詢單堂預約
+                    </a>
+                </div>
+
+                <!-- 方案 3：8堂主力期課 -->
+                <div class="bg-white rounded-2xl p-6 border-2 border-bamboo shadow-lg relative flex flex-col justify-between">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-bamboo text-white text-xs font-medium px-3 py-1 rounded-full tracking-wider whitespace-nowrap">
+                        最多學員選擇・推薦
+                    </div>
+                    <div>
+                        <span class="inline-block px-2.5 py-1 rounded bg-bamboo/10 text-bamboo text-xs font-medium mb-3">90分鐘 × 8堂（效期 2.5 個月）</span>
+                        <h3 class="text-lg font-bold text-ink">築基強身期課</h3>
+                        <div class="mt-4 pb-4 border-b border-stone-100">
+                            <p class="text-3xl font-serif font-bold text-bamboo whitespace-nowrap">NT$ 14,800</p>
+                            <p class="text-xs text-bamboo font-medium mt-1">平均 NT$ 1,850 / 堂（每小時僅 1,233 元）</p>
+                            <p class="text-xs text-inkLight mt-0.5">一對二共學：每人 NT$ 10,000（1,250/堂）</p>
+                        </div>
+                        <ul class="mt-4 space-y-2.5 text-sm text-inkLight">
+                            <li>✓ 每週 1 堂，建立穩定運動習慣</li>
+                            <li>✓ 完整掌握站樁、步法與一套入門功法</li>
+                            <li>✓ 附課後居家練習重點提示</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="mt-6 block w-full py-2.5 text-center rounded-lg bg-bamboo text-white text-sm font-medium hover:bg-bambooHover transition shadow-sm">
+                        諮詢築基期課
+                    </a>
+                </div>
+
+                <!-- 方案 4：12堂深度期課 -->
+                <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block px-2.5 py-1 rounded bg-goldLight text-gold text-xs font-medium mb-3">90分鐘 × 12堂（效期 4 個月）</span>
+                        <h3 class="text-lg font-bold text-ink">深度修養期課</h3>
+                        <div class="mt-4 pb-4 border-b border-stone-100">
+                            <p class="text-3xl font-serif font-bold text-ink whitespace-nowrap">NT$ 21,000</p>
+                            <p class="text-xs text-gold font-medium mt-1">平均 NT$ 1,750 / 堂（每小時僅 1,167 元）</p>
+                            <p class="text-xs text-inkLight mt-0.5">一對二共學：每人 NT$ 14,400（1,200/堂）</p>
+                        </div>
+                        <ul class="mt-4 space-y-2.5 text-sm text-inkLight">
+                            <li>✓ 系統修煉八極、八卦或劈掛身法</li>
+                            <li>✓ 深入氣息調節與全身整勁應用</li>
+                            <li>✓ 最優惠單堂平均價格</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="mt-6 block w-full py-2.5 text-center rounded-lg border border-stone-300 text-ink text-sm font-medium hover:bg-stone-100 transition">
+                        諮詢深度期課
+                    </a>
+                </div>
+            </div>
+
+            <!-- 永和周邊授課地點與場地說明 -->
+            <div class="mt-12 bg-paperDark/80 rounded-2xl p-6 sm:p-8 border border-stone-200/90">
+                <h3 class="text-lg font-bold text-ink mb-4 flex items-center">
+                    <svg class="w-5 h-5 mr-2 text-bamboo" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    授課地點與場地規則
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-inkLight leading-relaxed">
+                    <div>
+                        <p>可配合於學員自家社區健身房／韻律室授課（由學員登記訪客）；或由教練代為租借<strong class="text-ink">捷運頂溪站、永安市場站周邊專業運動教室</strong>（場地費實報實銷）。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. 教練資歷介紹 -->
+    <section id="coach" class="py-16 lg:py-24 bg-paperDark/60 border-t border-stone-200/70">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-paper rounded-2xl p-8 sm:p-10 border border-stone-200 shadow-sm">
+                <div class="flex flex-col md:flex-row gap-8 items-start">
+                    <div class="w-full md:w-1/3">
+                        <div class="rounded-xl overflow-hidden aspect-square bg-stone-200 border border-stone-300/60">
+                            <img src="https://wutang.tw/images/coach-photo-kevinwang-01.jpg" 
+                                 onerror="this.src='https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80'"
+                                 alt="王皓正 教練" 
+                                 class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="mt-4 text-center">
+                            <a href="https://wutang.tw/personage.php?id=5" target="_blank" rel="noopener noreferrer" class="text-xs text-bamboo hover:underline">
+                                查看中華武壇官網教練檔案 ↗
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="w-full md:w-2/3 space-y-5">
+                        <div>
+                            <span class="text-gold text-xs font-medium tracking-widest uppercase">INSTRUCTOR PROFILE</span>
+                            <h2 class="text-2xl sm:text-3xl font-bold text-ink mt-1">王皓正 教練</h2>
+                            <p class="text-bamboo font-medium text-sm mt-1">中華武壇國術推廣協會 教練／理事・中華民國體育運動總會 甲級國術教練</p>
+                        </div>
+
+                        <p class="text-inkLight text-sm sm:text-base leading-relaxed">
+                            自幼熱愛傳統文化與武學，師承武壇名師<strong class="text-ink">林仲曦老師</strong>，系統修習八極拳、劈掛掌、八卦掌、螳螂拳及傳統兵器。深知現代人長期處於高壓與久坐下的身體警訊，因此致力於將深奧的傳統武術轉化為「有邏輯、可驗證、安全不傷身」的現代身心修養課程。
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <div class="bg-paperDark/70 p-4 rounded-lg border border-stone-200/80">
+                                <h4 class="font-bold text-ink text-sm mb-2">國家級專業教練與裁判認證</h4>
+                                <ul class="text-xs text-inkLight space-y-1.5">
+                                    <li>• 中華民國體育運動總會 <strong class="text-ink">甲級國術教練</strong></li>
+                                    <li>• 中華民國體育運動總會 <strong class="text-ink">甲級國術裁判</strong></li>
+                                    <li>• 中華民國國武術總會 <strong class="text-ink">國術三段</strong></li>
+                                    <li>• 中華武壇國術推廣協會 <strong class="text-ink">八極拳推廣教練</strong></li>
+                                </ul>
+                            </div>
+
+                            <div class="bg-paperDark/70 p-4 rounded-lg border border-stone-200/80">
+                                <h4 class="font-bold text-ink text-sm mb-2">武術傳承與豐富執法資歷</h4>
+                                <ul class="text-xs text-inkLight space-y-1.5">
+                                    <li>• 師承林仲曦老師</li>
+                                    <li>• 中華武壇國術推廣協會 理事／副秘書長</li>
+                                    <li>• 全國/全民運動會代表隊選拔賽裁判</li>
+                                    <li>• 菁英盃/青年盃國武術錦標賽裁判</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. 常見問題 FAQ -->
+    <section id="faq" class="py-16 lg:py-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-gold text-sm font-medium tracking-widest">FAQ</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-ink mt-2">學員常見問題</h2>
+            </div>
+
+            <div class="space-y-4">
+                <details class="group bg-white rounded-xl border border-stone-200 p-5 [&_summary::-webkit-details-marker]:hidden" open>
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-ink">
+                        <span>Q1：完全沒有武術或運動底子，平時也很少運動，可以學嗎？</span>
+                        <span class="ml-4 text-bamboo transition group-open:rotate-45 text-xl">+</span>
+                    </summary>
+                    <p class="mt-3 text-sm text-inkLight leading-relaxed">
+                        完全可以。一對一教學最大的優勢就是「為您量身打造起點」。我們不會要求初學者做高難度的踢腿或蹲低馬步，而是從最基礎的呼吸、站姿調整與關節活絡開始，循序漸進建立體能與自信。
+                    </p>
+                </details>
+
+                <details class="group bg-white rounded-xl border border-stone-200 p-5 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-ink">
+                        <span>Q2：我今年 45～65 歲，筋骨很硬、甚至膝蓋偶爾會痠，適合練武術嗎？</span>
+                        <span class="ml-4 text-bamboo transition group-open:rotate-45 text-xl">+</span>
+                    </summary>
+                    <p class="mt-3 text-sm text-inkLight leading-relaxed">
+                        非常適合。筋骨僵硬正是需要透過正確伸展與站樁來改善的訊號。針對熟齡學員或膝蓋曾有不適者，課程會特別強調「重心對位」與「腿部肌群支撐」，避開傷膝蓋的動作角度，以養生、強身與提升平衡感為首要目標。
+                    </p>
+                </details>
+
+                <details class="group bg-white rounded-xl border border-stone-200 p-5 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-ink">
+                        <span>Q3：上課時間如何安排？</span>
+                        <span class="ml-4 text-bamboo transition group-open:rotate-45 text-xl">+</span>
+                    </summary>
+                    <p class="mt-3 text-sm text-inkLight leading-relaxed">
+                        採全預約制，可於平日晚間（19:00 後）時段協調雙方方便的時間。若遇臨時加班或其它事由，只需提前告知即可彈性改期，不扣堂數。
+                    </p>
+                </details>
+
+                <details class="group bg-white rounded-xl border border-stone-200 p-5 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-ink">
+                        <span>Q4：第一堂體驗課需要準備什麼服裝或器材？</span>
+                        <span class="ml-4 text-bamboo transition group-open:rotate-45 text-xl">+</span>
+                    </summary>
+                    <p class="mt-3 text-sm text-inkLight leading-relaxed">
+                        不需購買任何武術服或器材。只需穿著寬鬆透氣的運動服裝、平底運動鞋，並自備飲用水與小毛巾即可輕鬆前來體驗。
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. 預約與聯繫區塊 -->
+    <section id="contact" class="py-16 lg:py-24 bg-paperDark border-t border-stone-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-gold text-sm font-medium tracking-widest">START YOUR JOURNEY</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-ink mt-2">預約您的第一堂 60 分鐘身心體驗課</h2>
+            <p class="text-inkLight mt-4 max-w-2xl mx-auto leading-relaxed">
+                歡迎透過 LINE 直接與王教練聯繫，簡單告訴我您目前的<strong>運動習慣、想改善的身體狀況（如肩頸緊繃、想提升體力），以及希望上課的永和／中和地點與時段</strong>，我將為您安排專屬體驗時間。
+            </p>
+
+            <div class="mt-8 bg-white rounded-2xl p-8 border border-stone-200 shadow-sm max-w-xl mx-auto">
+                <div class="space-y-4">
+                    <!-- 請將 href 替換為您的 LINE 官方帳號或個人 LINE 預約連結 -->
+                    <a href="https://line.me/ti/p/~YOUR_LINE_ID" target="_blank" rel="noopener noreferrer" 
+                       class="flex items-center justify-center w-full py-4 px-6 rounded-xl bg-[#06C755] hover:bg-[#05b34c] text-white font-bold text-lg transition shadow-md">
+                        <svg class="w-6 h-6 mr-2.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+                        加 LINE 預約諮詢體驗課
+                    </a>
+
+                    <div class="text-xs text-inkLight pt-2 space-y-1">
+                        <p>預約暗號：請傳送「<strong class="text-ink">我想預約永和武術體驗課</strong>」</p>
+                        <p>授課範圍：新北市永和區、中和區周邊公園或室內運動空間</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="bg-ink text-stone-400 py-8 text-center text-xs">
+        <div class="max-w-6xl mx-auto px-4 space-y-2">
+            <p class="text-stone-200 font-serif text-sm">王皓正 教練｜新北永和地區一對一專屬指導・身心修養與科學強身</p>
+            <p>中華武壇國術推廣協會 教練｜中華民國體育運動總會 甲級國術教練</p>
+            <p class="pt-2 text-stone-500">© 2026 Wang Hao-Cheng Martial Arts Coaching. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- 手機版底部懸浮預約列 (Mobile Sticky CTA Bar) -->
+    <div class="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-stone-200 px-4 py-2.5 flex items-center justify-between gap-3 shadow-lg">
+        <div class="text-xs">
+            <p class="font-bold text-ink">新北永和地區一對一專屬指導</p>
+            <p class="text-bamboo font-medium">初次體驗 60 分鐘 NT$ 800</p>
+        </div>
+        <a href="#contact" class="px-5 py-2.5 rounded-lg bg-bamboo text-white text-sm font-bold shadow-sm hover:bg-bambooHover transition shrink-0">
+            立即預約諮詢
+        </a>
+    </div>
+
+    <!-- 簡易手機選單切換腳本 -->
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        // 點擊選單連結後自動收合
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
