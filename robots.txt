@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wanghctw.github.io/kungfu-profile/sitemap.xml
